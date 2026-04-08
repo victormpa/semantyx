@@ -1,13 +1,10 @@
 [project]
-name = "pyontology"
+name = "semantyx"
 version = "0.1.0"
 description = ""
-authors = [
-    {name = "victormpa",email = "victor.martins.dpaula@gmail.com"}
-]
+authors = [{ name = "victormpa", email = "victor.martins.dpaula@gmail.com" }]
 requires-python = ">=3.13"
-dependencies = [
-]
+dependencies = []
 
 
 [build-system]
